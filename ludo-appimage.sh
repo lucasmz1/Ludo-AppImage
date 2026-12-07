@@ -94,8 +94,8 @@ mv sharun-x86_64 sharun && chmod +x sharun && mv sharun ./Ludo-Linux-x11-x86_64*
 	/usr/lib/spa-0.2/*/* || true
 ./sharun -g && ln sharun AppRun
 mv assets ./bin && mv cores ./bin && mv database ./bin
-find ${GITHUB_WORKSPACE} -iname 'icon.svg' | xargs -i -t -exec cp {} .
-ln -f icon.svg .DirIcon
+find ${GITHUB_WORKSPACE} -iname 'icon.png' | xargs -i -t -exec cp {} .
+ln -f icon.png .DirIcon
 rm ludo
 cat << EOF > .env
 SHARUN_WORKING_DIR=\${SHARUN_DIR}/bin
